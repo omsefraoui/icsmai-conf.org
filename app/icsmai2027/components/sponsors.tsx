@@ -3,7 +3,7 @@
 import { motion } from "motion/react"
 import Image from "next/image"
 
-const SPONSORS = [1, 2, 3, 4, 5, 6, 8, 10, 11, 12, 13, 14, 17, 20, 21, 25, 26]
+const SPONSORS = [1, 2, 3, 4, 5, 6, 8, 10, 11, 12, 13, 14, 17, 20, 21, 25, 26, 27]
 
 export default function Sponsors() {
   return (
