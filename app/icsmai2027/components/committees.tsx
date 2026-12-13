@@ -11,9 +11,9 @@ export default function Committees() {
       "Mr. Yassine ZARHLOULE, President of Mohammed Premier University, Oujda, Morocco",
       "Mr. Farid EL HEBIL, Director of National School of Applied Sciences, Oujda, Morocco",
       "Mr. El Bekkay MAAROUF, Dean of Faculty of Sciences Oujda, Morocco",
-      //"Mr. Khalid SERRAJ, Dean of the Faculty of Medicine and Pharmacy, Oujda, Morocco",
+      "Mr. Khalid SERRAJ, Dean of the Faculty of Medicine and Pharmacy, Oujda, Morocco",
       //"Mr. Idriss DRIOUCHI, Dean of the Faculty of Legal, Economic and Social Sciences, Oujda, Morocco",
-     // "Mr. EL HOUSSINE OUCHNI, Dean of the Faculty of Letters and Human Sciences, Oujda, Morocco",
+      // "Mr. EL HOUSSINE OUCHNI, Dean of the Faculty of Letters and Human Sciences, Oujda, Morocco",
       "Mr. Mohammed BARBOUCHA, Director of Ecole des Hautes Etudes d'Ingénierie,  Oujda, Morocco",
       //"Mr. Abdelhafid CHAFI, Director of EST Oujda, Morocco",
       //"Mr. Ismail RADI, Dean of FS Oujda, Morocco",
@@ -30,15 +30,15 @@ export default function Committees() {
       "Pr. Réda YAHIAOUI, Marie and louis Pasteur University, France",*/
       "Pr. Omar ELMAZRIA, Université de lorraine , Nancy, France",
       "E-M. AR-REYOUCHI, UNED, Madrid, Spain",
-      
+
       //"K. GHOUMID, ENSAO, Med 1st University, Oujda, Morocco",
       //"M. SERRHINI, FSO, Med 1st University, Oujda, Morocco",
       //"M. CHOUKRI, FMPO, Med 1st University, Oujda, Morocco",
       //"F. PICAUD, Franche-Comté Univ. Besançon, France",
       //"R. YAHIAOUI, Franche-Comté Univ. Besançon, France",
     ],
-    "LOCAL ORGANIZING COMMITTEE": [
-     "H. Barboucha, ENSAO, Oujda, Morocco",
+    "LOCAL ORGANIZING & LOGISTICS COMMITTEE": [
+      "H. Barboucha, ENSAO, Oujda, Morocco",
       "S. Daoudi, FSO, Oujda, Morocco",
       "O. Sefraoui, ENSAO, Oujda, Morocco",
       "H. Bouali, ESTO, Oujda, Morocco",
@@ -48,22 +48,13 @@ export default function Committees() {
       "R. Malek, ENSAO, Oujda, Morocco",
       "A. Kerkri, ENSAO, Oujda, Morocco",
       "A. Benlghazi, ENSAO, Oujda, Morocco",
-      "R. Naciri, ENSAO, Oujda, Morocco",
-      "A. El Mezouari, ENSAO, Oujda, Morocco",
-      "M. Zeryouh, ENSAO, Oujda, Morocco",
-      "H. Chehabi, ENSAO, Oujda, Morocco",
-      "M. Saidi, Ex S/G santé publique, Oujda, Morocco",
-      "E-M. AR-REYOUCHI, UNED, Madrid, Spain",
       //"H. Benhaddouh, FMPO, Oujda, Morocco",
       //"Y. Bentata, FMPO, Oujda, Morocco",
       //"A. KERKOUR ELMIAD, FS, Oujda, Morocco",
       //"M. Yandouzi,  ENSAO, Oujda, Morocco",
-      "S. Chabel, EST Guelmim, Université Ibn Zohr, Morocco",
-      "F. Boushaba, ENSA, Oujda, Morocco", 
-      "A. EL Moussati, ENSAO, Oujda, Morocco",
 
       /*"M. KODAD, ESTO, UMP, Oujda, Morocco",
-        "D. BRIA, FSO, UMP, Oujda, Morocco",
+      "D. BRIA, FSO, UMP, Oujda, Morocco",
       "O. MOUSSAOUI, ESTO, UMP, Oujda, Morocco",
       "H. BOUALI, ESTO, UMP, Oujda, Morocco",
       "R. BENKADDOUR, ESTO, UMP, Oujda, Morocco",
@@ -84,6 +75,17 @@ export default function Committees() {
       "D. EL MOUJTAHIDE, FMPO, UMP, Oujda, Morocco",
       "A. SADDARI, FMPO, UMP, Oujda, Morocco",*/
     ],
+    "WORKSHOPS, REGISTRATION & OUTREACH COMMITTEE": [
+      "R. Naciri, ENSAO, Oujda, Morocco",
+      "A. El Mezouari, ENSAO, Oujda, Morocco",
+      "M. Zeryouh, ENSAO, Oujda, Morocco",
+      "H. Chehabi, ENSAO, Oujda, Morocco",
+      "M. Saidi, Ex S/G santé publique, Oujda, Morocco",
+      "E-M. AR-REYOUCHI, UNED, Madrid, Spain",
+      "S. Chabel, EST Guelmim, Université Ibn Zohr, Morocco",
+      "F. Boushaba, ENSA, Oujda, Morocco",
+      "A. EL Moussati, ENSAO, Oujda, Morocco",
+    ],
     /*"MEDICAL PROFESSORS ORGANIZING COMMITTEE": [
       "  H. Benhaddouh, FMPO, Oujda, Morocco",
       "  Y. Bentata, FMPO, Oujda, Morocco",
@@ -102,13 +104,11 @@ export default function Committees() {
     "STUDENT COMMITTEE": [
       //"R. Ghafir, UMP, Oujda, Morocco",
       "Redouane Baba, ENSAO, Oujda, Morocco",
-      "Talhaoui	Anas, ENSAO, Oujda, Morocco",
-      "Bouri	Aya, ENSAO, Oujda, Morocco",
-      "El-houadi	Ayoub, ENSAO, Oujda, Morocco",
-      "Benouda	Asame, ENSAO, Oujda, Morocco",
-      
+      "Talhaoui\tAnas, ENSAO, Oujda, Morocco",
+      "Bouri\tAya, ENSAO, Oujda, Morocco",
+      "El-houadi\tAyoub, ENSAO, Oujda, Morocco",
+      "Benouda\tAsame, ENSAO, Oujda, Morocco",
 
-      
       /*"Y. EL KANEB, UMP, Oujda, Morocco",
       "M. RAHMOUNI, UMP, Oujda, Morocco",
       "I. CHAHID, UMP, Oujda, Morocco",
@@ -153,7 +153,7 @@ export default function Committees() {
       "M. Galety, International University of Technology, Samarkand, Uzbekistan",
       "S. VARSHNEY, Sharda University, Greater Noida, India",
       "P. K. RAJPUT, UPES, Dehradun, India",
-       "S. Daoudi, FSO, Oujda, Morocco",
+      "S. Daoudi, FSO, Oujda, Morocco",
       "O. Sefraoui, ENSAO, Oujda, Morocco",
       "O. ELMAZRIA, Université de lorraine , Nancy, France",
       "D. Djeldjli, Université de Lorraine, Nancy, France",
@@ -182,12 +182,12 @@ export default function Committees() {
       //"N. DERGUINI, ENS de Kouba, Algeria",
       //"F. ABDI, FSDM, Fez, Morocco",
       "M. KADIC, Marie and louis Pasteur University, FEMTO-ST, France",
-     // "K. KASSMI, FSO, UMP, Oujda, Morocco",
+      // "K. KASSMI, FSO, UMP, Oujda, Morocco",
       "F. KARDOUS, ENSTA, Tunis, Tunisia",
       "A. SUBASI, Univ. Jeddah, Saudi Arabia",
       "S. MIAN QAISAR, LINEACT, CESI Eng School, France",
       "S. ZHGOON, Univ. Russia, Moscow, Russia",
-     // "K. SALHI, EHEI, Oujda, Morocco",
+      // "K. SALHI, EHEI, Oujda, Morocco",
       //"S. SAID, EHEI, Oujda, Morocco",
       "C. LEPERS, INT Paris, France",
       //"A. AHAITOUF, Univ. Sidi Med ben Abdellah, Fez, Morocco",
@@ -208,14 +208,14 @@ export default function Committees() {
       "D. DURAND, UPJV, Amiens, France",
       "N. KERZAZI, ENSIAS, Rabat, Morocco",
       "M. A. KASMI, FS, Oujda, Morocco",
-     // "N. OUERDI, FS, Oujda, Morocco",
+      // "N. OUERDI, FS, Oujda, Morocco",
       "I. HAMZAOUI, Univ. Valencience, France",
       "M. UMAR KHAN, COMSATS University, IslamAbad, Pakistan",
       "A. MOKHTARI, Univ. Gronoble, France",
       "M. Zeryouh, ENSA, Oujda, Morocco",
       "K. Alaoui, ENSA, Oujda, Morocco",
       "J. Oubaha, ENSA, Oujda, Morocco",
-      "A. BENLGHAZI, ENSAO, Oujda, Morocco", 
+      "A. BENLGHAZI, ENSAO, Oujda, Morocco",
       "A. EL MOUSSATI, ENSAO, Oujda, Morocco",
       "I. MAHI, ENSAO, Oujda, Morocco",
       "A. Abbadi, ENSAO, Oujda, Morocco",
@@ -236,8 +236,8 @@ export default function Committees() {
       "A. ABBADI, ENSA, Oujda, Morocco",
       "M. AISSAOUI, ENSA, Oujda, Morocco",
       "B. TIDHAF, ENSA, Oujda, Morocco",
-      "F. BOUSHABA, ENSA, Oujda, Morocco",  
-      "Y. Berrehili , ENSA, Oujda, Morocco",   
+      "F. BOUSHABA, ENSA, Oujda, Morocco",
+      "Y. Berrehili , ENSA, Oujda, Morocco",
       "Y. Regad , ENSA, Oujda, Morocco",
       //"R. KORIKACHE, ESTO, UMP, Oujda, Morocco",
       //"J. ZIDOUNI, ENSA, Oujda, Morocco",
@@ -254,7 +254,7 @@ export default function Committees() {
       "N. Kharmoum, CNRST, Rabat, Morocco",
       //"M. Boutaounte, ENCG, Dakhla, Morocco",
       //"M. S. ELYOUBI, FS, Kenitra, Morocco",
-     // "M. Blej, CRMEF, Oujda, Morocco",
+      // "M. Blej, CRMEF, Oujda, Morocco",
       /*"M. Tahrichi, ESTO, UMP, Oujda, Morocco",
       "A. Serghini, ESTO, UMP, Oujda, Morocco",
       "K. REKLAOUI, ENSA, Tetouane, Morocco",
@@ -272,7 +272,7 @@ export default function Committees() {
       //"A. BENLGHAZI, ENSAO, Oujda, Morocco",
       //"Z. Bougroune, ENSAO, Oujda, Morocco",
       "K. AZGHIOU, ENSAO, Oujda, Morocco",
-     /* "E. H. SEBBAR, FMPO, UMP, Oujda, Morocco",
+      /* "E. H. SEBBAR, FMPO, UMP, Oujda, Morocco",
       "D. EL MOUJTAHIDE, FMPO, UMP, Oujda, Morocco",
       "A. SADDARI, FMPO, UMP, Oujda, Morocco",
       "M Benheddi, FMPO, UMP, Oujda, Morocco",*/
@@ -280,13 +280,15 @@ export default function Committees() {
   }
 
   interface CommitteeIcons {
-    [key: string]: React.ReactNode;
+    [key: string]: React.ReactNode
   }
-  const committeeIcons:CommitteeIcons = {
+
+  const committeeIcons: CommitteeIcons = {
     "HONORARY COMMITTEE": <Award className="h-5 w-5" />,
-    "GENERAL CHAIRS": <User className="h-5 w-5" />,
+    "GENERAL CHAIR": <User className="h-5 w-5" />,
     "GENERAL CO-CHAIRS": <User className="h-5 w-5" />,
-    "LOCAL ORGANIZING COMMITTEE": <Users className="h-5 w-5" />,
+    "LOCAL ORGANIZING & LOGISTICS COMMITTEE": <Users className="h-5 w-5" />,
+    "WORKSHOPS, REGISTRATION & OUTREACH COMMITTEE": <Users className="h-5 w-5" />,
     //"MEDICAL PROFESSORS ORGANIZING COMMITTEE": <Stethoscope  className="h-5 w-5" />,
     "STUDENT COMMITTEE": <GraduationCap className="h-5 w-5" />,
     "TECHNICAL PROGRAM COMMITTEE": <BookOpen className="h-5 w-5" />,
@@ -311,7 +313,6 @@ export default function Committees() {
     },
   }
 
-
   return (
     <section
       id="committees"
@@ -319,20 +320,20 @@ export default function Committees() {
     >
       <div className="container px-4 md:px-6">
         <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5 }}
-            className="flex flex-col items-center justify-center space-y-4 text-center mb-12"
-          >
-            <div className="inline-block rounded-lg bg-primary/10 px-3 py-1 text-sm text-primary">
-              Conference Committees
-            </div>
-            <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">Meet Our Committees</h2>
-            <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              The dedicated team of professionals organizing and guiding ICSMAI 2027.
-            </p>
-          </motion.div>
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
+          className="flex flex-col items-center justify-center space-y-4 text-center mb-12"
+        >
+          <div className="inline-block rounded-lg bg-primary/10 px-3 py-1 text-sm text-primary">
+            Conference Committees
+          </div>
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">Meet Our Committees</h2>
+          <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
+            The dedicated team of professionals organizing and guiding ICSMAI 2027.
+          </p>
+        </motion.div>
 
         <Accordion type="single" collapsible className="w-full space-y-4">
           {Object.entries(committees).map(([committeeName, members], index) => (
@@ -344,11 +345,13 @@ export default function Committees() {
               <AccordionTrigger className="px-6 py-4 hover:no-underline hover:bg-muted/50 group">
                 <div className="flex items-center gap-3 text-left">
                   <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 group-hover:bg-primary/20 transition-colors">
-                    {committeeIcons[committeeName]}
+                    {committeeIcons[committeeName] ?? <Users className="h-5 w-5" />}
                   </div>
                   <div>
                     <h3 className="text-lg font-semibold">{committeeName}</h3>
-                    <p className="text-sm text-muted-foreground">{members.length} Members</p>
+                    <p className="text-sm text-muted-foreground">
+                      {members.length} {members.length === 1 ? "Member" : "Members"}
+                    </p>
                   </div>
                 </div>
               </AccordionTrigger>
@@ -361,7 +364,6 @@ export default function Committees() {
                   viewport={{ once: true }}
                 >
                   {members.map((member, memberIndex) => {
-              
                     return (
                       <motion.div key={memberIndex} variants={item}>
                         <div className="flex items-start p-3 rounded-md bg-muted/50 hover:bg-muted transition-colors">
