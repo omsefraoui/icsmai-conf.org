@@ -38,6 +38,7 @@ export default function Committees() {
       //"R. YAHIAOUI, Franche-Comté Univ. Besançon, France",
     ],
     "ORGANIZING & COORDINATION COMMITTEE": [
+      "K. GHOUMID, ENSAO, Oujda, Morocco",
       //"H. Barboucha, ENSAO, Oujda, Morocco",
       //"S. Daoudi, FSO, Oujda, Morocco",
       "O. Sefraoui, ENSAO, Oujda, Morocco",
@@ -186,6 +187,8 @@ export default function Committees() {
       "M. Grari, ESTO, Oujda, Morocco",
       "M.A. Moutaouekkil, ENSAO, Oujda, Morocco",
       "E. YUSIFLI ATISOL Paris, France",
+      "M. Soltani, Islamic Azad University, Mashhad Branch, Iran",
+      "Md. R.Hossain, Maharishi International University, Fairfield, USA",
       "M. ABBOUD-ABID ENP, Oran, Algeria",
       //"H. BOUROUINA, QPPC, Normal School Boussada, Algeria",
       "E-M. AR-REYOUCHI, UNED, Madrid, Spain & SNRT, Morocco",
