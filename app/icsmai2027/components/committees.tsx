@@ -173,6 +173,7 @@ export default function Committees() {
       "M.A. Madani, ENSAO, Oujda, Morocco",
       "D. Bahia, FSO, Oujda, Morocco",
       "A. Naji, ENSAO, Oujda, Morocco",
+      "R. Singh, University of South Dakota Vermillion, SD, USA",
       "R. Malek, ENSAO, Oujda, Morocco",
       "A. Kerkri, ENSAO, Oujda, Morocco",
       "Y. Ouzar, University Paris 8, Paris, France",
