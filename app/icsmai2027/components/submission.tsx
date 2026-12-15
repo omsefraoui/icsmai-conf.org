@@ -103,7 +103,7 @@ export default function Submission() {
                   <motion.div variants={item} className="flex flex-col sm:flex-row flex-wrap gap-4 mt-6">
                     <Button className="flex items-center gap-2" asChild>
                       <Link
-                        href="https://resource-cms.springernature.com/springer-cms/rest/v1/content/19338734/data/v1"
+                        href="https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/27841328/data/v1"
                         target="_blank"
                         rel="noreferrer noopener"
                       >
@@ -115,7 +115,7 @@ export default function Submission() {
 
                     <Button variant="secondary" className="flex items-center gap-2" asChild>
                       <Link
-                        href="https://resource-cms.springernature.com/springer-cms/rest/v1/content/19338728/data/v1"
+                        href="https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/26361882/data/v8"
                         target="_blank"
                         rel="noreferrer noopener"
                       >
