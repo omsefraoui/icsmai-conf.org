@@ -119,7 +119,7 @@ export default function Submission() {
                         target="_blank"
                         rel="noreferrer noopener"
                       >
-                        <FileCode2 className="h-4 w-4" />
+                        <Download className="h-4 w-4" />
                         Download LNNS LaTeX Template
                         <ExternalLink className="h-3 w-3" />
                       </Link>
