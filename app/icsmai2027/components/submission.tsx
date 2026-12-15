@@ -127,7 +127,7 @@ export default function Submission() {
 
                     <Button variant="outline" className="flex items-center gap-2" asChild>
                       <Link href="#acknowledgment">
-                        Go to CMT Platform acknowledgment
+                        CMT Acknowledgment
                       </Link>
                     </Button>
                   </motion.div>
