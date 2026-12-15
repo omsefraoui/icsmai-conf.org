@@ -3,7 +3,7 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { Button } from "@/components/ui/button"
-import { FileText, Download, BookOpen, FileCheck, Mail, Info, CheckCircle, ExternalLink } from "lucide-react"
+import { FileText, Download, BookOpen, FileCheck, Mail, Info, CheckCircle, ExternalLink, FileCode2 } from "lucide-react"
 import Link from "next/link"
 import { motion } from "framer-motion"
 
@@ -22,7 +22,7 @@ export default function Submission() {
   }
 
   const guidelines = [
-    "All submissions must follow the LNNS template and be written in English.",
+    "All submissions must follow the LNNS template (Word or LaTeX) and be written in English.",
     "Full papers are allowed a maximum of 8 pages.",
     "Authors will pay additional fees for each extra page (20 euros per page, up to 7 extra pages) in the LNNS format, excluding bibliographic references.",
     "Papers exceeding these limits may be rejected without review. A clearly marked appendix can be included for supplementary materials, but the appendix will be read at the discretion of the reviewers; therefore, the main body of the paper should contain sufficient details to assess its contributions.",
@@ -100,14 +100,31 @@ export default function Submission() {
                     </div>
                   </motion.div>
 
-                  <motion.div variants={item} className="flex flex-col sm:flex-row gap-4 mt-6">
+                  <motion.div variants={item} className="flex flex-col sm:flex-row flex-wrap gap-4 mt-6">
                     <Button className="flex items-center gap-2" asChild>
-                      <Link href="https://resource-cms.springernature.com/springer-cms/rest/v1/content/19338734/data/v1" target="_blank" rel="noreferrer noopener">
+                      <Link
+                        href="https://resource-cms.springernature.com/springer-cms/rest/v1/content/19338734/data/v1"
+                        target="_blank"
+                        rel="noreferrer noopener"
+                      >
                         <Download className="h-4 w-4" />
                         Download LNNS Word Template
                         <ExternalLink className="h-3 w-3" />
                       </Link>
                     </Button>
+
+                    <Button variant="secondary" className="flex items-center gap-2" asChild>
+                      <Link
+                        href="https://resource-cms.springernature.com/springer-cms/rest/v1/content/19338728/data/v1"
+                        target="_blank"
+                        rel="noreferrer noopener"
+                      >
+                        <FileCode2 className="h-4 w-4" />
+                        Download LNNS LaTeX Template
+                        <ExternalLink className="h-3 w-3" />
+                      </Link>
+                    </Button>
+
                     <Button variant="outline" className="flex items-center gap-2" asChild>
                       <Link href="#acknowledgment">
                         Go to CMT Platform acknowledgment
