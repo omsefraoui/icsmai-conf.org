@@ -10,13 +10,13 @@ export default function Registration() {
   const earlyBirdPlans = [
     {
       name: "Student",
-      price: { morocco: "1700 dhs", foreign: "230 euros" },
+      price: { morocco: "1700 dhs", foreign: "250 euros" },
       description: "For full-time students:  Registration + lunch (or dinner) ",
       buttonText: "Register as Student",
     },
     {
       name: "Student++",
-      price: { morocco: "2300 dhs", foreign: "270 euros" },
+      price: { morocco: "2300 dhs", foreign: "300 euros" },
       description: "For full-time students:  Registration + 1 night all inclusive + lunch and dinner)",
       buttonText: "Register as Student",
     },
@@ -44,13 +44,13 @@ export default function Registration() {
   const regularPlans = [
     {
       name: "Student",
-      price: { morocco: "2000 dhs", foreign: "250 euros" },
+      price: { morocco: "2000 dhs", foreign: "300 euros" },
       description: "For full-time students:  Registration ",
       buttonText: "Register as Student",
     },
     {
       name: "Student++",
-      price: { morocco: "2600 dhs", foreign: "300 euros" },
+      price: { morocco: "2600 dhs", foreign: "350 euros" },
       description: "For full-time students:  Registration + 1 night all inclusive + lunch and dinner",
     },
     /*{
