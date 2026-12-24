@@ -247,6 +247,7 @@ export default function Committees() {
       "M. BENHADDOU, ENA, Oujda, Morocco",
       //"A. BENBRIKE, FS, Oujda, Morocco",
       "R. CHEIKH, ENSA, Oujda, Morocco",
+      "R. Kouddane, ENSA, Oujda, Morocco",      
       "A. ABBADI, ENSA, Oujda, Morocco",
       "M. AISSAOUI, ENSA, Oujda, Morocco",
       "B. TIDHAF, ENSA, Oujda, Morocco",
@@ -302,6 +303,9 @@ export default function Committees() {
       "M. DEROUICH, ENSAO, Oujda, Morocco",
       "M. Emharraf, ENSAO, Oujda, Morocco",
       "EL. ELMAGROUD , ENSAO, Oujda, Morocco",
+      "M. Chourak , ENSAO, Oujda, Morocco",
+
+       
 
        
 
