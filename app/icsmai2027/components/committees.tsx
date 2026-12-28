@@ -289,6 +289,7 @@ export default function Committees() {
       "M. El Ayachi, ENSAO, Oujda, Morocco",
       "A. Karkri, ENSAO, Oujda, Morocco",
       "C. Taybi, ENSAO, Oujda, Morocco",
+      "A. Benlghazi, ENSAO, Oujda, Morocco",
       "S. Naimi, ENSAO, Oujda, Morocco",
       "A. Benslimane, ENSAO, Oujda, Morocco",
       "K. Hamzaoui, ENSAO, Oujda, Morocco",
