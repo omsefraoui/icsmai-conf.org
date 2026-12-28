@@ -103,8 +103,8 @@ export default function Submission() {
                   <motion.div variants={item} className="flex flex-col sm:flex-row flex-wrap gap-4 mt-6">
                     <Button className="flex items-center gap-2" asChild>
                       <a
-                        href="/templates/Microsoft+Word+Proceedings+Templates.zip"
-                        download="Microsoft+Word+Proceedings+Templates.zip"
+                        href="/templates/springer-lnns-word-templates.zip"
+                        download="springer-lnns-word-templates.zip"
                       >
                         <Download className="h-4 w-4" />
                         Download LNNS Word Template
@@ -113,8 +113,8 @@ export default function Submission() {
 
                     <Button variant="secondary" className="flex items-center gap-2" asChild>
                       <a
-                        href="/templates/Proceedings+LaTeX2e+package.zip"
-                        download="Proceedings+LaTeX2e+package.zip"
+                        href="/templates/springer-lnns-latex-package.zip"
+                        download="springer-lnns-latex-package.zip"
                       >
                         <Download className="h-4 w-4" />
                         Download LNNS LaTeX Template
