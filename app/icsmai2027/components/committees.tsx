@@ -309,7 +309,7 @@ export default function Committees() {
       "W. MRABTI,  ENCGO , Oujda, Morocco",
       "K. HACHAMI, ESTO, Oujda, Morocco",
       "O. LAMSELLEK, CRMEFO, Oujda, Morocco",
-      "M. Chourak , ENSAO, Oujda, Morocco",
+      
       
   
 
