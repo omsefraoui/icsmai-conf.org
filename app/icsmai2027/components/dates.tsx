@@ -12,27 +12,29 @@ export default function Dates() {
       description: "Start submitting your research papers.",
     },
     {
-      date: "December 31, 2026",
+      oldDate: "December 31, 2026",
+      date: "February 02, 2027",
       title: "Paper Submission Deadline",
       description: "Last day to submit your papers for review.",
     },
     {
-      date: "December 31, 2026",
+      oldDate: "December 31, 2026",
+      date: "February 02, 2027",
       title: "Poster Submission Deadline",
       description: "Last day to submit posters.",
     },
     {
-      date: "January 31, 2027",
+      date: "February 28, 2027",
       title: "Notification of Acceptance",
       description: "Authors will be notified of acceptance decisions.",
     },
     {
-      date: " February 20, 2027",
+      date: "March 15, 2027",
       title: "Camera-Ready Submission",
       description: "Deadline for final camera-ready papers.",
     },
     {
-      date: "March 15, 2027",
+      date: "March 31, 2027",
       title: "Early Registration Deadline",
       description: "Last day for early bird registration rates.",
     },
@@ -82,8 +84,13 @@ export default function Dates() {
                     <Card className={`w-full max-w-md ${index % 2 === 0 ? "md:mr-8" : "md:ml-8"}`}>
                       <CardContent className="p-6">
                         <div className="flex flex-col space-y-2">
-                          <div className="flex items-center space-x-2 text-primary">
-                            <CalendarClock className="h-5 w-5" />
+                          <div className="flex items-center flex-wrap gap-2 text-primary">
+                            <CalendarClock className="h-5 w-5 shrink-0" />
+                            {item.oldDate && (
+                              <span className="line-through text-muted-foreground text-sm">
+                                {item.oldDate}
+                              </span>
+                            )}
                             <span className="font-semibold">{item.date}</span>
                           </div>
                           <h3 className="text-xl font-bold">{item.title}</h3>
